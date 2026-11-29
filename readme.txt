@@ -4,7 +4,7 @@ Tags: woocommerce, announcement bar, notification bar, promo bar, sale banner
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.1.2
+Stable tag: 1.1.8
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -24,10 +24,10 @@ disabled bar adds nothing to your pages.
 
 = Documentation and links =
 
-* **Documentation**: [plogins.com/plogins-notice/docs/](https://plogins.com/plogins-notice/docs/)
-* **Plugin page**: [plogins.com/plogins-notice/](https://plogins.com/plogins-notice/)
-* **Source code**: [github.com/wppoland/plogins-notice](https://github.com/wppoland/plogins-notice)
-* **Bug reports and feature requests**: [github.com/wppoland/plogins-notice/issues](https://github.com/wppoland/plogins-notice/issues)
+* **Documentation**: [plogins.com/anonco/docs/](https://plogins.com/anonco/docs/)
+* **Plugin page**: [plogins.com/anonco/](https://plogins.com/anonco/)
+* **Source code**: [github.com/wppoland/anonco](https://github.com/wppoland/anonco)
+* **Bug reports and feature requests**: [github.com/wppoland/anonco/issues](https://github.com/wppoland/anonco/issues)
 
 
 = Features =
@@ -42,6 +42,34 @@ disabled bar adds nothing to your pages.
 * No layout-shift beyond the bar's own height; assets load only when the bar is active.
 * Translation ready (POT included) and a clean uninstall.
 * HPOS and cart/checkout blocks compatible.
+
+== Anonco Pro ==
+
+Anonco Pro is a separate paid plugin that extends Anonco.
+
+Included in Anonco:
+
+* Store-wide bar
+* Message with safe HTML
+* CTA button
+* Custom colours
+* Dismissal without cookies
+
+Anonco Pro adds:
+
+* CTA click analytics
+* Impression analytics
+* Page targeting
+* Multiple bars
+* A/B testing
+* Role targeting
+* Geo and device targeting
+
+The free edition is not a trial and its features stay available without a time limit.
+
+* **Anonco Pro** - [plogins.com/anonco-pro/](https://plogins.com/anonco-pro/)
+* **Compare editions and pricing** - [plogins.com/anonco-pro/pricing/](https://plogins.com/anonco-pro/pricing/)
+* **PRO documentation** - [plogins.com/anonco-pro/docs/](https://plogins.com/anonco-pro/docs/)
 
 == Installation ==
 
@@ -82,8 +110,9 @@ Yes. This plugin is compatible with WordPress Multisite. Network activate it or 
 
 == Screenshots ==
 
-1. The announcement bar on a storefront.
-2. The settings screen with a live preview.
+1. Announcement bar with a call-to-action button across the top of the shop.
+2. Settings under WooCommerce > Announcement Bar, with a live preview.
+3. The bar on a phone.
 
 == External Services ==
 
@@ -94,6 +123,24 @@ Anonco does not connect to any external services. Your bar settings (message, li
 Anonco is fully translatable and ships the `anonco.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.8 =
+* Removed an unused field from the PRO notice config that still carried old release wording.
+
+= 1.1.7 =
+* PRO notice on the settings screen: plainer wording and plain quotes in the feature cards.
+
+= 1.1.6 =
+* Fixed: the live preview showed allowed HTML such as `<strong>` and links as raw tags. It now renders the message with the same tags the bar keeps on save.
+
+= 1.1.5 =
+* Fixed: clearing the announcement text on the settings screen now shows the placeholder in the live preview instead of the previously saved message.
+
+= 1.1.4 =
+* Fixed: deleting the plugin on a multisite network now removes its settings from every site, not only the main one.
+
+= 1.1.3 =
+* Links point at the new plogins.com address and the renamed GitHub repository.
 
 = 1.1.2 =
 * The upgrade notice's "Coming soon" and "Get notified" labels are English source strings for every language; Polish sites used to get their own Polish source text, which translators in other languages then saw untranslated.

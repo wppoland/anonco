@@ -4,21 +4,17 @@
  * scripts/gen-pro-upsell.mjs. The admin upsell renders this; curate the
  * feature list to fit this plugin's settings screen (do not invent features).
  *
- * @package plogins-notice-pro
+ * @package anonco-pro
  */
 
 defined('ABSPATH') || exit;
 
 return [
     'name'       => 'Anonco Pro',
-    'url'        => 'https://plogins.com/plogins-notice-pro/pricing/',
+    'url'        => 'https://plogins.com/anonco-pro/pricing/',
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Click and impression analytics, page, role, geo and device targeting, multiple bars and A/B testing. Feature-complete PRO.',
-        'pl' => 'Analityka, targetowanie stron, ról, krajów i urządzeń, wiele pasków oraz testy A/B. Kompletna wersja PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'CTA click analytics', 'desc' => 'Aggregate daily click counts for the CTA button and message links, no personal data.'],
@@ -26,11 +22,11 @@ return [
         ],
         [
             'en' => ['title' => 'Impression analytics', 'desc' => 'Per-bar view and dismissal counts with a breakdown on the analytics screen.'],
-            'pl' => ['title' => 'Analityka wyświetleń', 'desc' => 'Zliczenia wyświetleń i zamknięć per pasek, z podziałem na paski w panelu analityki.'],
+            'pl' => ['title' => 'Analityka wyświetleń', 'desc' => 'Zliczenia wyświetleń i zamknięć dla każdego paska, z zestawieniem w panelu analityki.'],
         ],
         [
             'en' => ['title' => 'Page targeting', 'desc' => 'Show bars on every page, shop catalog, product pages, or cart and checkout only.'],
-            'pl' => ['title' => 'Targetowanie stron', 'desc' => 'Pokaż pasek na każdej stronie, w katalogu sklepu, na produkcie lub tylko w koszyku i kasie.'],
+            'pl' => ['title' => 'Wybór stron', 'desc' => 'Pokaż pasek na każdej stronie, w katalogu sklepu, na produkcie lub tylko w koszyku i kasie.'],
         ],
         [
             'en' => ['title' => 'Multiple bars', 'desc' => 'Up to five announcement bars at once, each with its own message, colours and schedule.'],
@@ -38,15 +34,15 @@ return [
         ],
         [
             'en' => ['title' => 'A/B testing', 'desc' => 'Split-test variant B message and CTA against the control; analytics show CTR per variant.'],
-            'pl' => ['title' => 'Testy A/B', 'desc' => 'Porównaj wariant B komunikatu i CTA z wariantem kontrolnym; analityka pokazuje CTR per wariant.'],
+            'pl' => ['title' => 'Testy A/B', 'desc' => 'Porównaj wariant B komunikatu i CTA z wariantem kontrolnym; analityka pokazuje CTR każdego wariantu.'],
         ],
         [
             'en' => ['title' => 'Role targeting', 'desc' => 'Show bars to everyone, guests, logged-in customers or selected roles.'],
-            'pl' => ['title' => 'Targetowanie ról', 'desc' => 'Pokaż paski wszystkim, gościom, zalogowanym klientom lub wybranym rolom.'],
+            'pl' => ['title' => 'Wybór ról', 'desc' => 'Pokaż paski wszystkim, gościom, zalogowanym klientom lub wybranym rolom.'],
         ],
         [
             'en' => ['title' => 'Geo and device targeting', 'desc' => 'Country allow/deny lists by ISO code and mobile or desktop rules.'],
-            'pl' => ['title' => 'Targetowanie geo i urządzeń', 'desc' => 'Listy dozwolonych lub zablokowanych krajów (kody ISO) oraz reguły mobile/desktop.'],
+            'pl' => ['title' => 'Kraje i urządzenia', 'desc' => 'Listy dozwolonych lub zablokowanych krajów (kody ISO) oraz reguły dla telefonów i komputerów.'],
         ],
         [
             'en' => ['title' => 'Extends free Anonco', 'desc' => 'Requires the active free Anonco plugin; delivered through Freemius with licensing and automatic updates.'],

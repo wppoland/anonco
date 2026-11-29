@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       Anonco - Announcement Bar for WooCommerce
- * Plugin URI:        https://plogins.com/plogins-notice/
+ * Plugin URI:        https://plogins.com/anonco/
  * Description:        A dismissible announcement or promo bar for store-wide messages and offers, with colours and an optional link.
- * Version:           1.1.2
+ * Version:           1.1.8
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
@@ -14,7 +14,7 @@
  * Text Domain:       anonco
  * Domain Path:       /languages
  * WC requires at least: 8.0
- * WC tested up to: 11.0
+ * WC tested up to: 11.2
  *
  * @package Notice
  */
@@ -25,7 +25,7 @@ namespace Notice;
 
 defined('ABSPATH') || exit;
 
-const VERSION     = '1.1.2';
+const VERSION     = '1.1.8';
 const PLUGIN_FILE = __FILE__;
 
 define('NOTICE_DIR', plugin_dir_path(__FILE__));
