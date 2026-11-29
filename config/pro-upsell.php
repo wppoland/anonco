@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Click and impression analytics, page, role, geo and device targeting, multiple bars and A/B testing. Feature-complete PRO.',
-        'pl' => 'Analityka, targetowanie stron, ról, krajów i urządzeń, wiele pasków oraz testy A/B. Kompletna wersja PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'CTA click analytics', 'desc' => 'Aggregate daily click counts for the CTA button and message links, no personal data.'],
