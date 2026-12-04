@@ -122,6 +122,12 @@ Anonco does not connect to any external services. Your bar settings (message, li
 
 Anonco is fully translatable and ships the `anonco.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Anonco stores its settings in your WordPress database and, when a bar is dismissible, remembers a visitor's dismissal in their browser's localStorage (no cookies, no personal data); it sends no data off-site.
+
+Full details: [plogins.com/anonco/privacy/](https://plogins.com/anonco/privacy/)
+
 == Changelog ==
 
 = 1.1.8 =
